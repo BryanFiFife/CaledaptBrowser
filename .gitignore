@@ -1,0 +1,17 @@
+target/
+__pycache__/
+*.py[cod]
+.venv/
+*.exe
+*.dll
+*.so
+*.a
+*.pcap*
+*.log
+.env
+.env.*
+*evidence*/
+CaledaptEngine/
+CaledaptReader/
+*.pem
+*.key
